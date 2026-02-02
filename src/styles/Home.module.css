@@ -77,21 +77,21 @@
   width: 100%;
 }
 
-.about-me-container {
+.multi-paragraph {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.mission-container {
   background-color: var(--dark-espresso);
 }
 
-.about-me-contents {
+.mission-contents {
   display: flex;
   flex-direction: row-reverse;
   gap: 3rem;
-}
-
-.about-me-contents img {
-  width: 300px;
-  height: 400px;
-  border-radius: 2rem;
-  object-fit: cover;
+  font-size: 1.1em;
 }
 
 .services-container {
@@ -100,8 +100,8 @@
 }
 
 .services-cards-container {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
   gap: 2rem;
   justify-content: center;
 }
@@ -109,7 +109,6 @@
 .services-card {
   background-color: var(--warm-marshmallow);
   color: var(--burnt);
-  width: 20rem;
   border: 2px solid var(--kindling);
   padding: 1rem;
   border-radius: 1rem;
@@ -118,7 +117,7 @@
   gap: 2rem;
   align-items: center;
   text-align: left;
-  min-height: 23rem;
+  min-height: 20rem;
 }
 
 .services-card h2 {
@@ -157,8 +156,22 @@
   content: "[" counter(list) "] ";
 }
 
-.pricing-container {
+.about-me-container {
   background-color: var(--dark-wine);
+}
+
+.about-me-contents {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 3rem;
+  font-size: 1.1em;
+}
+
+.about-me-contents img {
+  width: 300px;
+  height: 400px;
+  border-radius: 2rem;
+  object-fit: cover;
 }
 
 .credentials {
