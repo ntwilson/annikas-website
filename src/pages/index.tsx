@@ -195,7 +195,6 @@ export default function Home() {
               annika.wilson@voiceslp.com
             </a>
           </address>
-          <a className={styles["contact-button"]} href="https://annika-wilson.clientsecure.me/contact-widget">Access Client Portal</a>
         </footer>
       </div >
     </>
